@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Educational Article</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="article-page">
+
+    <!-- Mobile Header -->
+    <header class="article-mobile-header">
+        <span class="article-title">Machine Learning Guide</span>
+        <button class="menu-btn" onclick="toggleSidebar()">☰</button>
+    </header>
+
+    <!-- Mobile overlay -->
+    <div class="sidebar-overlay" onclick="toggleSidebar()"></div>
+
+    <div class="article-layout">
+
+        <!-- Sidebar -->
+        <aside class="article-sidebar" id="articleSidebar">
+            <nav class="sidebar-nav" id="sidebarNav"></nav>
+        </aside>
+
+        <!-- Content (PASTE YOUR FULL CONTENT INSIDE THIS – unchanged) -->
+        <main class="article-content">
+
+            <h2 class="c17" id="h.ckl8cjq25kx5"><span class="c4 c10">Introduction to Machine Learning &ndash; A
+                    Step-by-Step
+                    Guide</span></h2>
+            <h3 class="c6" id="h.chxst2mzmyk2"><span class="c5 c4">Introduction</span></h3>
+            <p class="c1"><span class="c3 c2">Machine Learning (ML) is a rapidly evolving field in modern technology
+                    that
+                    empowers systems to process large amounts of data, identify meaningful patterns, and make informed
+                    decisions
+                    with minimal human intervention. Its applications span industries such as healthcare, banking,
+                    e-commerce,
+                    logistics, education, and digital media.</span></p>
+            <p class="c1"><span class="c2">This article serves as a comprehensive introduction to machine learning,
+                    explaining
+                    its fundamental concepts, real-world applications, working mechanism, major categories, commonly
+                    used
+                    algorithms, and a practical example. The goal is to give beginners a clear and practical
+                    understanding of
+                    machine learning.</span></p>
+            <h3 class="c6" id="h.ymr3n6vrtbth"><span class="c5 c4">Life Without Machine Learning</span></h3>
+            <p class="c1"><span class="c3 c2">Before the widespread adoption of machine learning, computer systems
+                    operated
+                    solely on rule-based programming. Developers manually defined explicit instructions for every
+                    possible
+                    scenario. While this approach proved effective for small-scale or predictable tasks, it failed when
+                    confronted with large datasets and complicated, real-world challenges.</span></p>
+            <p class="c1"><span class="c2">For instance, email systems lacked the ability to automatically filter
+                    unwanted
+                    messages, fraud detection systems failed to identify emerging fraud patterns, and recommendation
+                    features
+                    were virtually nonexistent. Machine learning revolutionized this landscape by empowering systems to
+                    learn
+                    from historical data and adapt their behavior automatically, eliminating the need for frequent
+                    manual
+                    intervention.</span></p>
+            <h3 class="c6" id="h.zhkmkksqt8jq"><span class="c4 c5">Machine Learning in Daily Life</span></h3>
+            <p class="c1"><span class="c2">Machine learning plays a crucial role in various aspects of our daily lives,
+                    often
+                    operating seamlessly in the background.</span></p>
+            <p class="c1"><span class="c4">Email and Spam Filtering<br></span><span class="c3 c2">Email platforms employ
+                    machine
+                    learning algorithms to identify spam, phishing attempts, and unwanted messages. These algorithms
+                    analyze
+                    email content and user behavior, enabling them to automatically sort messages and enhance their
+                    accuracy
+                    over time. This ensures cleaner and safer inboxes for users.</span></p>
+            <p class="c1"><span class="c4">Streaming Platforms<br></span><span class="c3 c2">Video and music streaming
+                    services
+                    utilize machine learning to comprehend viewing and listening preferences. By analyzing watch history
+                    and
+                    interaction patterns, these platforms suggest personalized content, helping users discover shows,
+                    movies,
+                    and songs that align with their interests.</span></p>
+            <p class="c1"><span class="c4">Healthcare Monitoring<br></span><span class="c2">Wearable fitness trackers
+                    and health
+                    apps employ machine learning to monitor various health metrics, including activity levels, sleep
+                    patterns,
+                    and heart rate. These systems detect unusual patterns and provide valuable insights that encourage
+                    healthier
+                    habits and early detection of potential health issues.</span></p>
+            <h3 class="c6" id="h.l48u99hyzcq4"><span class="c5 c4">What Is Machine Learning?</span></h3>
+            <p class="c1"><span class="c2">Machine learning is a subset of artificial intelligence that enables systems
+                    to learn
+                    from data and improve performance without being explicitly programmed. Unlike rigid rule-based
+                    systems,
+                    machine learning models analyze historical data to identify</span><span
+                    class="c4">&nbsp;</span><span class="c3 c2">patterns and correlations.</span></p>
+            <p class="c1"><span class="c2">In practical applications, machine learning facilitates predictions, data
+                    classification, and automated decision-making based on prior data analysis.</span></p>
+            <h3 class="c6" id="h.vynwnurgddhm"><span class="c5 c4">How Machine Learning Works</span></h3>
+            <p class="c1"><span class="c3 c2">Machine learning processes begin by collecting relevant data. This data is
+                    then
+                    analyzed to identify meaningful patterns, such as correlations, frequencies, or relationships. Using
+                    these
+                    patterns, a model is trained to perform tasks like prediction or classification. Once the model
+                    generates
+                    results, its performance is assessed using evaluation metrics. Based on this feedback, the model is
+                    refined
+                    and retrained. As more data becomes available, the system gradually enhances its accuracy and
+                    reliability.</span></p>
+            <p class="c1 c7"><span class="c3 c2"></span></p>
+            <p class="c1"><span class="c2">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span
+                    style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 520.50px; height: 378.74px;"><img
+                        alt="" src="images/image4.png"
+                        style="width: 612.48px; height: 501.33px; margin-left: -51.94px; margin-top: -84.40px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);"
+                        title=""></span></p>
+            <p class="c7 c8"><span class="c3 c2"></span></p>
+            <h3 class="c6" id="h.payxxgko32mi"><span class="c5 c4">Types of Machine Learning</span></h3>
+            <p class="c1"><span class="c2">Machine learning can be broadly categorized into
+                    three main
+                    types:</span></p>
+            <h3 class="c6" id="h.ei8qrps8wjip"><span
+                    style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 568.50px; height: 239.15px;"><img
+                        alt="" src="images/image3.png"
+                        style="width: 587.38px; height: 369.60px; margin-left: -9.44px; margin-top: -89.80px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);"
+                        title=""></span></h3>
+            <p class="c1 c7"><span class="c3 c2"></span></p>
+            <p class="c1"><span class="c4">Supervised Learning<br></span><span class="c2">Supervised learning utilizes
+                    labeled
+                    datasets, where the correct output is already known. The model learns by comparing its predictions
+                    with
+                    actual outcomes. Common applications include predicting exam scores, diagnosing medical conditions,
+                    and
+                    assessing credit risk.<br> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                    &nbsp;
+                    &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span
+                    style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 323.75px; height: 270.50px;"><img
+                        alt="" src="images/image6.png"
+                        style="width: 323.75px; height: 381.24px; margin-left: 0.00px; margin-top: -88.35px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);"
+                        title=""></span></p>
+            <p class="c1"><span class="c4">Unsupervised Learning<br></span><span class="c2">Unsupervised learning
+                    operates with
+                    unlabeled data and focuses on identifying patterns or groupings. It is widely employed in analyzing
+                    customer
+                    behavior, clustering documents, and detecting anomalies.<br> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                    &nbsp;
+                    &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                    &nbsp;
+                    &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span
+                    style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 285.50px; height: 208.88px;"><img
+                        alt="" src="images/image2.png"
+                        style="width: 285.50px; height: 314.73px; margin-left: 0.00px; margin-top: -83.62px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);"
+                        title=""></span></p>
+            <p class="c1"><span class="c4">Reinforcement Learning<br></span><span class="c3 c2">Reinforcement learning
+                    involves
+                    learning through trial and error. The system interacts with an environment and receives feedback in
+                    the form
+                    of rewards or penalties. This approach is commonly used in robotic control systems, game-playing
+                    agents, and
+                    automated trading systems.<br></span></p>
+            <p class="c1"><span
+                    style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 624.00px; height: 397.00px;"><img
+                        alt="" src="images/image5.png"
+                        style="width: 624.00px; height: 477.00px; margin-left: 0.00px; margin-top: -36.00px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);"
+                        title=""></span></p>
+            <p class="c8 c7"><span class="c3 c2"></span></p>
+            <h3 class="c6 c9" id="h.uwmtdtlxwfam"><span class="c5 c4"></span></h3>
+            <h3 class="c6" id="h.wltm2751734h"><span class="c5 c4">Comparison Between Supervised and Unsupervised
+                    Learning</span></h3>
+            <p class="c1"><span class="c2 c3">Supervised and unsupervised learning are two distinct approaches to data
+                    analysis.
+                    Supervised learning requires labeled data and aims to enhance prediction accuracy for known
+                    outcomes.
+                    It&rsquo;s particularly effective for tasks like classification and regression. On the other hand,
+                    unsupervised learning operates without labeled data and focuses on uncovering hidden patterns within
+                    datasets. While supervised learning is goal-oriented, unsupervised learning primarily serves an
+                    exploratory
+                    purpose, aiding in understanding data structure.</span></p>
+            <p class="c1 c7"><span class="c3 c2"></span></p>
+            <p class="c1"><span class="c2">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                    &nbsp;
+                    &nbsp; &nbsp; </span><span
+                    style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 400.00px; height: 385.00px;"><img
+                        alt="" src="images/image1.png"
+                        style="width: 502.00px; height: 456.74px; margin-left: -102.00px; margin-top: -41.59px; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px);"
+                        title=""></span></p>
+            <p class="c8 c7"><span class="c3 c2"></span></p>
+            <h3 class="c6" id="h.yfisri4l5r62"><span class="c5 c4">Choosing the Right Machine Learning Approach</span>
+            </h3>
+            <p class="c1"><span class="c2">The choice of a machine learning method depends on several factors. For
+                    instance,</span></p>
+            <ul class="c15 lst-kix_sc1126p1lye6-0 start">
+                <li class="c0 li-bullet-0"><span class="c4">Nature of the problem:</span><span
+                        class="c3 c2">&nbsp;Prediction
+                        tasks typically require supervised learning<br></span></li>
+                <li class="c0 li-bullet-0"><span class="c4">Availability of data:</span><span class="c2">&nbsp;The
+                        availability
+                        of labeled data influences the choice between supervised and unsupervised learning</span></li>
+                <li class="c0 li-bullet-0"><span class="c4">Computational requirements:</span><span
+                        class="c3 c2">&nbsp;Simple
+                        models are preferred when resources are limited<br></span></li>
+                <li class="c0 li-bullet-0"><span class="c4">Business objectives:</span><span class="c3 c2">&nbsp;Budget,
+                        time
+                        constraints, and scalability influence model selection<br></span></li>
+            </ul>
+            <p class="c1"><span class="c3 c2">Ultimately, selecting the correct approach improves efficiency and reduces
+                    implementation costs.</span></p>
+            <p class="c8 c7"><span class="c3 c2"></span></p>
+            <h3 class="c6" id="h.z2n9h1qck6qc"><span class="c5 c4">Machine Learning Algorithms</span></h3>
+            <p class="c1"><span class="c2">Machine learning algorithms are mathematical techniques that enable machine
+                    learning
+                    models to solve specific problems. </span></p>
+            <p class="c1"><span class="c4">Classification Algorithms<br></span><span class="c2">Classification
+                    algorithms
+                    categorize data into predefined classes, such as Support Vector Machines, Decision Trees, Logistic
+                    Regression, and K-Nearest Neighbor.</span></p>
+            <p class="c1"><span class="c4">Regression Algorithms<br></span><span class="c2">Regression algorithms
+                    predict
+                    continuous values, commonly used in demand estimation, salary prediction, and performance
+                    forecasting</span>
+            </p>
+            <p class="c1"><span class="c4">Clustering Algorithms<br></span><span class="c2">Clustering algorithms group
+                    similar
+                    data points together, often used in customer segmentation and pattern analysis.</span></p>
+            <p class="c8 c7"><span class="c3 c2"></span></p>
+            <h3 class="c6" id="h.jktnfx12n7rn"><span class="c5 c4">Practical Use Case: Predicting Student
+                    Performance</span>
+            </h3>
+            <p class="c1"><span class="c3 c2">Predicting student academic performance is a prevalent supervised learning
+                    problem
+                    where the output is either numerical or categorical. Regression models are widely used because they
+                    are
+                    simple to understand and easy to interpret.</span></p>
+            <p class="c1"><span class="c3 c4">Key Data Variables</span></p>
+            <ul class="c15 lst-kix_63myj9byg5ad-0 start">
+                <li class="c0 li-bullet-0"><span class="c3 c2">Attendance percentage<br></span></li>
+                <li class="c0 li-bullet-0"><span class="c3 c2">Previous exam scores<br></span></li>
+                <li class="c0 li-bullet-0"><span class="c3 c2">Study hours per week<br></span></li>
+                <li class="c0 li-bullet-0"><span class="c3 c2">Participation in assignments<br></span></li>
+                <li class="c0 li-bullet-0"><span class="c3 c2">Socio-economic background<br></span></li>
+                <li class="c0 li-bullet-0"><span class="c3 c2">Access to learning resources<br></span></li>
+            </ul>
+            <p class="c1"><span class="c4">Model Functionality<br></span><span class="c3 c2">The model is trained using
+                    historical student data and tested on new records to evaluate its performance. Accuracy is measured
+                    using
+                    error metrics such as Mean Absolute Error (MAE) and Mean Squared Error (MSE), where lower values
+                    indicate
+                    better predictive performance.</span></p>
+            <p class="c1 c7"><span class="c3 c2"></span></p>
+            <h3 class="c6" id="h.igl4vbhy4f01"><span class="c5 c4">Summary</span></h3>
+            <p class="c1"><span class="c2">This introduction to machine learning aims to provide a comprehensive
+                    understanding
+                    of its fundamental concepts and operational principles. It explains how machine learning enables
+                    systems to
+                    independently learn from data, discover patterns, and make decisions without relying on
+                    predetermined rules.
+                    The tutorial explores the various types of machine learning, including supervised, unsupervised, and
+                    reinforcement learning, and explains the commonly used algorithms</span><span
+                    class="c4">&nbsp;</span><span class="c2">in classification, regression, and clustering. By examining
+                    practical applications and a concrete
+                    real-world use case, this guide establishes a solid foundation for beginners to further explore
+                    machine
+                    learning concepts and apply them to data-driven challenges.</span></p>
+            <p class="c8 c7"><span class="c3 c2"></span></p>
+            <div>
+                <p class="c7 c18"><span class="c3 c14"></span></p>
+            </div>
+
+            <!-- ============================= -->
+            <!-- 🔽 PASTE YOUR NEW HTML CONTENT HERE 🔽 -->
+            <!-- (Everything inside <body> of your uploaded file) -->
+            <!-- ============================= -->
+
+        </main>
+
+    </div>
+
+    <script>
+        const sidebar = document.getElementById('articleSidebar');
+        const overlay = document.querySelector('.sidebar-overlay');
+        const nav = document.getElementById('sidebarNav');
+
+        function toggleSidebar() {
+            sidebar.classList.toggle('open');
+            overlay.classList.toggle('show');
+        }
+
+        function closeSidebar() {
+            sidebar.classList.remove('open');
+            overlay.classList.remove('show');
+        }
+
+        // Build nav from headings
+        const headings = document.querySelectorAll('.article-content h2, .article-content h3');
+
+        headings.forEach(h => {
+            if (!h.id) return;
+
+            const link = document.createElement('a');
+            link.href = `#${h.id}`;
+            link.textContent = h.innerText;
+            link.dataset.target = h.id;
+
+            link.className = h.tagName === 'H2'
+                ? 'nav-section'
+                : 'nav-subsection';
+
+            // ✅ Close sidebar on mobile click
+            link.addEventListener('click', () => {
+                if (window.innerWidth <= 900) closeSidebar();
+            });
+
+            nav.appendChild(link);
+        });
+
+        // ✅ Active section highlighting
+        const observer = new IntersectionObserver(
+            entries => {
+                entries.forEach(entry => {
+                    const id = entry.target.id;
+                    const navLink = document.querySelector(
+                        `.sidebar-nav a[data-target="${id}"]`
+                    );
+
+                    if (entry.isIntersecting) {
+                        document
+                            .querySelectorAll('.sidebar-nav a')
+                            .forEach(a => a.classList.remove('active'));
+
+                        if (navLink) navLink.classList.add('active');
+                    }
+                });
+            },
+            {
+                rootMargin: '-40% 0px -55% 0px',
+                threshold: 0
+            }
+        );
+
+        headings.forEach(section => observer.observe(section));
+    </script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,228 @@
+/* ========== Base ========== */
+.article-page {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: #f1f5f9;
+  color: #1f2937;
+  line-height: 1.8;
+}
+
+/* ========== Layout ========== */
+.article-layout {
+  display: flex;
+  max-width: 1320px;
+  margin: auto;
+  padding: 1rem;
+}
+
+/* ========== Sidebar ========== */
+.article-sidebar {
+  width: 300px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1.5rem 1.25rem;
+  margin-right: 1.5rem;
+  position: sticky;
+  top: 1rem;
+  height: calc(100vh - 2rem);
+  overflow-y: auto;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Sidebar links */
+.nav-section {
+  font-weight: 700;
+  margin-top: 1rem;
+  color: #1d4ed8;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.nav-section:hover {
+  color: #1e40af;
+}
+
+.nav-subsection {
+  margin-top: 0.4rem;
+  padding-left: 1rem;
+  font-size: 0.92rem;
+  color: #374151;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.nav-subsection:hover {
+  color: #111827;
+}
+
+/* ========== Content ========== */
+.article-content {
+  flex: 1;
+  max-width: 840px;
+  background: #ffffff;
+  padding: 2.75rem 3rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+}
+
+/* Paragraph spacing */
+.article-content p {
+  margin: 1.2rem 0;
+  font-size: 1.02rem;
+}
+
+/* Images */
+.article-content img {
+  max-width: 88%;
+  margin: 2rem auto;
+  display: block;
+  border-radius: 10px;
+}
+
+/* ========== Headings ========== */
+.article-content h2 {
+  margin-top: 3.5rem;
+  font-size: 1.75rem;
+  font-weight: 800;
+  padding-bottom: 0.6rem;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.article-content h3 {
+  margin-top: 2.2rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+/* Bold only true emphasis text (not body copy) */
+.article-content .c4,
+.article-content .c5,
+.article-content .c10,
+.article-content .c11,
+.article-content strong,
+.article-content b {
+  font-weight: 700;
+  color: #111827;
+}
+
+/* Lists */
+.article-content ul {
+  padding-left: 1.4rem;
+  margin: 1.5rem 0;
+}
+
+.article-content li {
+  margin: 0.6rem 0;
+}
+
+/* ========== Mobile Header ========== */
+.article-mobile-header {
+  display: none;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: #ffffff;
+  padding: 0.9rem 1.25rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.article-title {
+  font-weight: 700;
+}
+
+.menu-btn {
+  font-size: 1.6rem;
+  background: none;
+  border: none;
+}
+
+/* Overlay */
+.sidebar-overlay {
+  display: none;
+}
+
+/* Active nav item */
+.sidebar-nav a.active {
+  color: #111827;
+  font-weight: 800;
+  position: relative;
+}
+
+/* Left indicator bar */
+.sidebar-nav a.active::before {
+  content: "";
+  position: absolute;
+  left: -12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 70%;
+  background: #2563eb;
+  border-radius: 4px;
+}
+
+/* ================= IMAGE CENTERING FIX ================= */
+/* Center Google Docs cropped image viewport */
+.article-content span[style*="overflow"] {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Remove inline image offsets & center image */
+.article-content img {
+  display: block;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+/* ========== Mobile ========== */
+@media (max-width: 900px) {
+  .article-layout {
+    flex-direction: column;
+    padding: 0.5rem;
+  }
+
+  .article-sidebar {
+    position: fixed;
+    left: -100%;
+    top: 0;
+    height: 100%;
+    margin: 0;
+    border-radius: 0;
+    z-index: 100;
+    transition: left 0.3s ease;
+  }
+
+  .article-sidebar.open {
+    left: 0;
+  }
+
+  .sidebar-overlay.show {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    z-index: 90;
+  }
+
+  .article-mobile-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .article-content {
+    padding: 1.75rem 1.25rem;
+    margin-top: 0.75rem;
+  }
+
+  .article-content img {
+    max-width: 100%;
+  }
+}
